@@ -1,5 +1,8 @@
 # Changelog
 
+## Desktop downloads: on request
+- This repository has no releases, so the Mac DMG and Windows installer links returned 404. The site no longer shows those download links or the one-line install; email sales@zyvor.dev for a desktop build.
+
 ## Windows installer (unsigned)
 - Windows 10/11 x64 installer is built unsigned in CI (SHA-256 beside it) and listed in Downloads. SmartScreen may warn; choose More info, then Run anyway. Same 30-day trial key. The Releases page link is used until the asset is published.
 
