@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Freight, finally clear.</strong><br />
-  Logistics TMS for India · Mac + Windows desktop · web on any OS · phones · 30-day trial · Private source
+  Logistics TMS for India · Desktop builds on request · web on any OS · phones · 30-day trial · Private source
 </p>
 
 <p align="center">
@@ -33,13 +33,7 @@
 
 ## Install
 
-Apple-clean landing. Muse-style **one command**, plus Mac DMG and phone IPA/APK buttons in the homepage Downloads section.
-
-**Mac**
-
-```bash
-curl -fsSL https://zyvorai.github.io/tracko-install/install.sh | bash
-```
+There is no public desktop download yet (this repository has no releases). Email <sales@zyvor.dev> for the Mac or Windows build and a free 30-day trial key. Driver and Scanner IPA/APK files are in [`downloads/`](./downloads).
 
 Then: **Server / Settings** → your hub (`http://127.0.0.1:8080` or LAN).
 
@@ -49,8 +43,8 @@ Then: **Server / Settings** → your hub (`http://127.0.0.1:8080` or LAN).
 
 | Section | What |
 |---------|------|
-| [Downloads](./#downloads) | Mac DMG · Driver/Scanner IPA + APK |
-| Install | OS tabs + one-line command |
+| [Downloads](./#downloads) | Driver/Scanner IPA + APK · desktop builds on request |
+| Install | How to request the desktop build |
 | Gallery / features | Control tower, India pack |
 | Docs | [VENDOR_UAT](./VENDOR_UAT.md) · [MOBILE_RELEASE](./MOBILE_RELEASE.md) · [INTEGRATIONS](./INTEGRATIONS.md) · [WHATSAPP](./WHATSAPP.md) |
 | Privacy / security | Hub-owned data model |
@@ -62,7 +56,7 @@ Then: **Server / Settings** → your hub (`http://127.0.0.1:8080` or LAN).
 
 | Surface | Status |
 |---------|--------|
-| Mac DMG via `install.sh` + Downloads | Live |
+| Desktop download (Mac, Windows) | Not public; email sales@zyvor.dev |
 | Phone IPA/APK sideload | Live (UDID); TestFlight export ready |
 | Realtime map (hub) | Live |
 | India live rails | Env-gated — demo until credentials |

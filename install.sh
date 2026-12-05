@@ -15,7 +15,7 @@ echo "  base=$BASE_URL"
 echo
 
 if [[ "$OS" != "Darwin" ]]; then
-  echo "This script installs the macOS Apple Silicon DMG. For Windows 10/11 x64 see the Windows installer under Downloads."
+  echo "This script installs the macOS Apple Silicon DMG. There is no public Windows download; email sales@zyvor.dev."
   echo "On Linux, open Tracko in your browser against your hub; the same 30-day trial key works (sales@zyvor.dev)."
   exit 1
 fi
@@ -33,7 +33,7 @@ URL="${TRACKO_DMG_URL:-https://github.com/zyvorai/tracko-install/releases/downlo
 echo "Downloading $URL"
 HTTP_CODE="$(curl -sL -o /dev/null -w '%{http_code}' --head "$URL" 2>/dev/null || true)"
 if [[ "$HTTP_CODE" == "404" ]]; then
-  echo "The Tracko DMG is not published yet (HTTP 404): $URL"
+  echo "There is no public Tracko DMG download yet (HTTP 404): $URL"
   echo "Email sales@zyvor.dev for the build, or set TRACKO_DMG_URL to a DMG you already have."
   rm -rf "$TMP_DIR"
   exit 1

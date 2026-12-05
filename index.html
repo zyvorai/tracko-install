@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Tracko — Public beta</title>
-  <meta name="description" content="Tracko is the logistics TMS for India’s freight. Public beta — one command to install on Mac. Live control tower, GST, e-Way, SIM, FASTag, RFQ." />
+  <meta name="description" content="Tracko is the logistics TMS for India’s freight. Public beta — desktop builds on request. Live control tower, GST, e-Way, SIM, FASTag, RFQ." />
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
@@ -18,7 +18,7 @@
   <meta property="og:locale" content="en_IN" />
   <meta property="og:url" content="https://zyvorai.github.io/tracko-install/" />
   <meta property="og:title" content="Tracko — Public beta" />
-  <meta property="og:description" content="Logistics TMS for India. One command to install. Private source." />
+  <meta property="og:description" content="Logistics TMS for India. Desktop builds on request. Private source." />
   <meta property="og:image" content="https://zyvorai.github.io/tracko-install/assets/og-branded.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -26,7 +26,7 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Tracko — Public beta" />
-  <meta name="twitter:description" content="Logistics TMS for India. One command to install on Mac." />
+  <meta name="twitter:description" content="Logistics TMS for India. Desktop builds on request." />
   <meta name="twitter:image" content="https://zyvorai.github.io/tracko-install/assets/og-branded.png" />
   <meta name="twitter:image:alt" content="Tracko control tower — public beta" />
 
@@ -53,7 +53,6 @@
     "operatingSystem": "macOS",
     "description": "Logistics TMS for India’s freight — control tower, GST, e-Way, FASTag. Public beta.",
     "offers": { "@type": "Offer", "price": "2999", "priceCurrency": "INR" },
-    "installUrl": "https://zyvorai.github.io/tracko-install/install.sh",
     "image": "https://zyvorai.github.io/tracko-install/assets/og-branded.png",
     "publisher": { "@type": "Organization", "name": "Zyvor", "url": "https://github.com/zyvorai" },
     "softwareVersion": "0.3.0"
@@ -77,7 +76,7 @@
       {
         "@type": "Question",
         "name": "Is there a Windows version?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. A Windows 10/11 (x64) installer is built unsigned in CI, so Windows SmartScreen may show an unknown-publisher warning (choose More info, then Run anyway; a signed build is coming). It uses the same 30-day trial key. Linux uses the browser against your hub. Phones use the Driver and Scanner apps." }
+        "acceptedAnswer": { "@type": "Answer", "text": "There is no public Windows download at the moment. Email sales@zyvor.dev about a Windows build; it uses the same 30-day trial key. Linux uses the browser against your hub. Phones use the Driver and Scanner apps." }
       }
     ]
   }
@@ -129,12 +128,12 @@
         <h1 class="brand">Tracko</h1>
       </div>
       <p class="lede animate">Freight, finally clear.</p>
-      <p class="sub animate">One control tower for India’s road logistics — GST, e-Way, SIM, FASTag, RFQ. Install in a single line.</p>
+      <p class="sub animate">One control tower for India’s road logistics — GST, e-Way, SIM, FASTag, RFQ.</p>
       <div class="cta-row animate">
         <a class="btn btn-shine" href="#downloads">Download apps</a>
-        <button class="btn btn-ghost" id="hero-copy" type="button">Copy Mac install</button>
+        <a class="btn btn-ghost" id="hero-request" href="mailto:sales@zyvor.dev?subject=Tracko%20desktop%20build">Request desktop build</a>
       </div>
-      <p class="hint animate" style="margin-top: 1rem;" id="hero-hint">Mac DMG · iPhone IPA · Android APK · 30-day trial key</p>
+      <p class="hint animate" style="margin-top: 1rem;" id="hero-hint">Desktop builds on request · iPhone IPA · Android APK · 30-day trial key</p>
     </section>
 
     <section class="film" id="film" aria-label="Product">
@@ -151,26 +150,25 @@
 
     <section class="section reveal" id="downloads">
       <h2>Downloads</h2>
-      <p class="section-lead">Grab the binary for your device. Phones ship as sideload IPA/APK for UAT; App Store / TestFlight export is ready when you have ASC keys. Mac also has a one-line install below.</p>
+      <p class="section-lead">Grab the binary for your device. Phones ship as sideload IPA/APK for UAT; App Store / TestFlight export is ready when you have ASC keys. Desktop builds are not publicly downloadable yet.</p>
       <div class="download-grid">
         <article class="download-card">
           <p class="phone-kicker">Desktop</p>
           <h3>Mac</h3>
-          <p>Apple Silicon · notarized DMG</p>
+          <p>Apple Silicon</p>
           <div class="download-actions">
-            <a class="btn" href="mailto:sales@zyvor.dev?subject=Tracko%20DMG%200.2.0%20build">Request DMG 0.2.0</a>
+            <a class="btn" href="mailto:sales@zyvor.dev?subject=Tracko%20Mac%20build">Request the Mac build</a>
           </div>
-          <p class="hint">DMG 0.2.0 is being published: email <a href="mailto:sales@zyvor.dev">sales@zyvor.dev</a> for the build now.</p>
+          <p class="hint">No public Mac download yet. Email <a href="mailto:sales@zyvor.dev">sales@zyvor.dev</a> for the build.</p>
         </article>
         <article class="download-card">
           <p class="phone-kicker">Desktop</p>
           <h3>Windows</h3>
-          <p>Windows 10/11 x64 · installer (.exe) · 30-day trial key from <a href="mailto:sales@zyvor.dev?subject=Tracko%20Windows%2030-day%20trial%20key">sales@zyvor.dev</a></p>
+          <p>Windows 10/11 x64</p>
           <div class="download-actions">
-            <a class="btn" href="https://github.com/zyvorai/tracko-install/releases/download/v0.2.0-windows/Tracko-TMS-Setup-x64.exe">Download for Windows (x64, 0.2.0)</a>
+            <a class="btn" href="mailto:sales@zyvor.dev?subject=Tracko%20Windows%20build">Ask about Windows</a>
           </div>
-          <p class="hint">SHA-256: <code>6aaa66e298fdcd7e72616b6a9af3716c906c62baec48505e94f59d4065d03933</code> (also published beside the installer as <code>Tracko-TMS-Setup-x64.exe.sha256</code>).</p>
-          <p class="hint">Unsigned build: Windows SmartScreen may show an unknown-publisher warning; choose More info, then Run anyway. A signed build is coming.</p>
+          <p class="hint">No public Windows download at the moment. Email <a href="mailto:sales@zyvor.dev">sales@zyvor.dev</a>.</p>
         </article>
         <article class="download-card driver-tone">
           <p class="phone-kicker">Doorstep</p>
@@ -196,8 +194,8 @@
         <p>One 30-day trial key works everywhere, because your Tracko hub checks it, not each device.</p>
         <ul>
           <li><strong>Hub + web app:</strong> in any browser on Windows, Linux or Mac</li>
-          <li><strong>Windows desktop:</strong> x64 installer (unsigned)</li>
-          <li><strong>Mac desktop:</strong> Apple Silicon DMG</li>
+          <li><strong>Windows desktop:</strong> ask sales@zyvor.dev</li>
+          <li><strong>Mac desktop:</strong> Apple Silicon build on request</li>
           <li><strong>Android:</strong> Driver and Scanner APK</li>
           <li><strong>iPhone:</strong> Driver and Scanner IPA</li>
         </ul>
@@ -260,21 +258,8 @@
     </section>
 
     <section class="section reveal" id="install">
-      <h2>One command. That’s it.</h2>
-      <p class="section-lead">Prefer the button? Use <a href="#downloads">Downloads</a>. Or copy the one-liner — Mac script fetches the DMG for you.</p>
-
-      <div class="install-card glass">
-        <div class="install-tabs" role="tablist" aria-label="Platform">
-          <button class="tab active" id="tab-mac" role="tab" data-os="mac" type="button" aria-selected="true" aria-controls="install-panel" tabindex="0">Mac</button>
-        </div>
-        <div id="install-panel" role="tabpanel" aria-labelledby="tab-mac">
-          <div class="cmd-row">
-            <code id="install-cmd">curl -fsSL https://zyvorai.github.io/tracko-install/install.sh | bash</code>
-            <button class="btn btn-shine" id="copy-btn" type="button">Copy</button>
-          </div>
-          <p class="hint" id="os-hint">macOS Apple Silicon. Installs to /Applications and launches.</p>
-        </div>
-      </div>
+      <h2>Get the desktop build.</h2>
+      <p class="section-lead">There is no public desktop download yet. Email <a href="mailto:sales@zyvor.dev?subject=Tracko%20desktop%20build">sales@zyvor.dev</a> for the build and a free 30-day trial key. The Driver and Scanner apps are in <a href="#downloads">Downloads</a>.</p>
     </section>
 
     <!-- Feature deep dives -->
@@ -365,7 +350,7 @@
           <dl>
             <div><dt>Hub</dt><dd id="spec-api-version">API / plan 0.3.0 · world_class</dd></div>
             <div><dt>Desktop</dt><dd id="spec-desktop-version">Desktop build 0.2.0</dd></div>
-            <div><dt>Install</dt><dd>Homepage downloads + Mac one-liner</dd></div>
+            <div><dt>Install</dt><dd>Phone apps on this page · desktop on request</dd></div>
             <div><dt>Realtime</dt><dd>SSE <code>/api/v1/events</code></dd></div>
             <div><dt>Store</dt><dd>JSON + optional Postgres SoT · backup &amp; restore scripts</dd></div>
             <div><dt>Languages</dt><dd>Customer portal in English · हिन्दी · ગુજરાતી</dd></div>
@@ -380,11 +365,11 @@
     <section class="section band reveal" id="privacy">
       <div class="inner">
         <h2>Private by design.</h2>
-        <p class="section-lead">Your hub. Your data. Public page only ships installers.</p>
+        <p class="section-lead">Your hub. Your data. Public page ships no source.</p>
         <ul class="test-list">
           <li>Application source is not published<span>This repo is install + marketing only</span></li>
           <li>Hub runs on your machine or VPS<span>Postgres + JWT under your control</span></li>
-          <li>Downloads on this page<span>Mac DMG · phone IPA/APK</span></li>
+          <li>Downloads on this page<span>Phone IPA/APK</span></li>
           <li>Report issues without secrets<span>Redact API keys in feedback</span></li>
         </ul>
         <p class="hint" style="margin-top: 1.5rem;"><a href="./SECURITY.md">Security policy</a> · <a href="./PRIVACY.md">Privacy note</a></p>
@@ -396,13 +381,13 @@
       <h2>Public test checklist</h2>
       <p class="section-lead">Fifteen minutes. Tell us what broke.</p>
       <ul class="test-list">
-        <li>Install on Mac with the command above<span>Allow Gatekeeper if prompted</span></li>
+        <li>Install the Mac build from sales@zyvor.dev<span>Apple Silicon</span></li>
         <li>Server / Settings → hub API<span><code>http://127.0.0.1:8080</code> or LAN IP</span></li>
         <li>Control Tower · live map<span>SSE + GPS sim on demo hubs</span></li>
         <li>Shipment · assign · Alerts<span>India rails may be demo</span></li>
       </ul>
       <div class="cta-row" style="margin-top: 2rem;">
-        <a class="btn" href="#install">Install Tracko</a>
+        <a class="btn" href="#install">Get Tracko</a>
         <a class="btn btn-ghost" href="./PUBLIC_TEST.md">Full guide</a>
       </div>
     </section>
@@ -418,11 +403,11 @@
           </details>
           <details>
             <summary>Where do I download the apps?</summary>
-            <p>Use the <a href="#downloads">Downloads</a> section: Mac DMG, Driver/Scanner IPA and APK. Mac also has a one-line install command. </p>
+            <p>The Driver and Scanner IPA and APK are in <a href="#downloads">Downloads</a>. For the desktop app, email <a href="mailto:sales@zyvor.dev">sales@zyvor.dev</a>.</p>
           </details>
           <details>
             <summary>Is there a Windows version?</summary>
-            <p>Yes. Use the Windows 10/11 (x64) installer in Downloads, with the same 30-day trial key. It is unsigned, so SmartScreen may warn: choose More info, then Run anyway. Linux uses the browser against your hub. Phones use the Driver and Scanner apps.</p>
+            <p>There is no public Windows download at the moment. Email <a href="mailto:sales@zyvor.dev">sales@zyvor.dev</a> about a Windows build; it uses the same 30-day trial key. Linux uses the browser against your hub. Phones use the Driver and Scanner apps.</p>
           </details>
           <details>
             <summary>Where does my data live?</summary>
@@ -449,7 +434,7 @@
       <h2>Beta status</h2>
       <p class="section-lead">Honest snapshot of what’s live.</p>
       <div class="status-grid">
-        <div class="status ok"><strong>Mac install</strong><span>Live via install.sh</span></div>
+        <div class="status warn"><strong>Desktop download</strong><span>On request</span></div>
         <div class="status ok"><strong>GH Pages</strong><span>Marketing + scripts</span></div>
         <div class="status ok"><strong>Realtime SSE</strong><span>Hub feature</span></div>
         <div class="status warn"><strong>India live rails</strong><span>Demo until credentials</span></div>
@@ -486,11 +471,8 @@
 
     <section class="section bare reveal finale">
       <h2>Ready when you are.</h2>
-      <div class="install-card glass" style="margin-top: 1.5rem;">
-        <div class="cmd-row">
-          <code id="install-cmd-2">curl -fsSL https://zyvorai.github.io/tracko-install/install.sh | bash</code>
-          <button class="btn btn-shine" id="copy-btn-2" type="button">Copy</button>
-        </div>
+      <div class="cta-row" style="margin-top: 1.5rem;">
+        <a class="btn" href="mailto:sales@zyvor.dev?subject=Tracko%20desktop%20build">Email sales@zyvor.dev</a>
       </div>
     </section>
   </main>

@@ -1,67 +1,27 @@
-const PAGES = 'https://zyvorai.github.io/tracko-install';
-
-const cmds = {
-  mac: `curl -fsSL ${PAGES}/install.sh | bash`,
-};
-
-const hints = {
-  en: {
-    mac: 'macOS Apple Silicon. Installs to /Applications and launches.',
-  },
-  hi: {
-    mac: 'macOS Apple Silicon — /Applications में इंस्टॉल होकर लॉन्च होगा।',
-  },
-};
-
 const copy = {
   en: {
     lede: 'Freight, finally clear.',
-    sub: 'One control tower for India’s road logistics — GST, e-Way, SIM, FASTag, RFQ. Install in a single line.',
-    heroCopy: 'Copy install command',
-    seeProduct: 'See the product',
+    sub: 'One control tower for India’s road logistics — GST, e-Way, SIM, FASTag, RFQ.',
+    request: 'Request desktop build',
   },
   hi: {
     lede: 'फ्रेट, आख़िरकार साफ़।',
-    sub: 'भारत की रोड लॉजिस्टिक्स के लिए एक कंट्रोल टॉवर — GST, e-Way, SIM, FASTag, RFQ। एक कमांड में इंस्टॉल।',
-    heroCopy: 'इंस्टॉल कमांड कॉपी करें',
-    seeProduct: 'प्रॉडक्ट देखें',
+    sub: 'भारत की रोड लॉजिस्टिक्स के लिए एक कंट्रोल टॉवर — GST, e-Way, SIM, FASTag, RFQ।',
+    request: 'डेस्कटॉप बिल्ड माँगें',
   },
 };
 
 let lang = localStorage.getItem('tracko-lang') || 'en';
 
-function setOs(os) {
-  document.querySelectorAll('.tab').forEach((t) => {
-    const on = t.dataset.os === os;
-    t.classList.toggle('active', on);
-    t.setAttribute('aria-selected', on ? 'true' : 'false');
-    t.tabIndex = on ? 0 : -1;
-  });
-  const cmd = cmds[os] || cmds.mac;
-  ['install-cmd', 'install-cmd-2', 'hero-cmd'].forEach((id) => {
-    const el = document.getElementById(id);
-    if (el) el.textContent = cmd;
-  });
-  const pack = hints[lang] || hints.en;
-  const hint = document.getElementById('os-hint');
-  if (hint) {
-    hint.textContent = pack[os] || pack.mac;
-  }
+function setHeroText() {
   const heroHint = document.getElementById('hero-hint');
   if (heroHint) {
-    heroHint.textContent = 'macOS Apple Silicon · Windows installer · 30-day trial key works on every device';
+    heroHint.textContent = 'Desktop builds on request · 30-day trial key works on every device';
   }
   const eyebrow = document.getElementById('hero-eyebrow');
   if (eyebrow) {
-    eyebrow.textContent = 'Mac · Apple Silicon';
+    eyebrow.textContent = 'Mac · Phones';
   }
-  const panel = document.getElementById('install-panel');
-  if (panel) panel.setAttribute('aria-labelledby', `tab-${os}`);
-  window.__trackoCmd = cmd;
-}
-
-function detectOs() {
-  return 'mac';
 }
 
 function applyLang(next) {
@@ -70,75 +30,21 @@ function applyLang(next) {
   const c = copy[lang];
   const lede = document.querySelector('.lede');
   const sub = document.querySelector('.hero .sub');
-  const heroBtn = document.getElementById('hero-copy');
-  const see = document.querySelector('.cta-row .btn-ghost');
+  const request = document.getElementById('hero-request');
   if (lede) lede.textContent = c.lede;
   if (sub) sub.textContent = c.sub;
-  if (heroBtn) heroBtn.textContent = c.heroCopy;
-  if (see) see.textContent = c.seeProduct;
+  if (request) request.textContent = c.request;
   document.querySelectorAll('[data-lang]').forEach((btn) => {
     btn.classList.toggle('active', btn.dataset.lang === lang);
     btn.setAttribute('aria-pressed', btn.dataset.lang === lang ? 'true' : 'false');
   });
-  const os = document.querySelector('.tab.active')?.dataset.os || detectOs();
-  setOs(os);
+  setHeroText();
 }
-
-function showToast(msg) {
-  const el = document.getElementById('toast');
-  if (!el) return;
-  el.textContent = msg || 'Copied to clipboard';
-  el.hidden = false;
-  requestAnimationFrame(() => el.classList.add('show'));
-  clearTimeout(showToast._t);
-  showToast._t = setTimeout(() => {
-    el.classList.remove('show');
-    setTimeout(() => { el.hidden = true; }, 250);
-  }, 1600);
-}
-
-async function copyText(text, btn) {
-  if (!text) return;
-  try {
-    await navigator.clipboard.writeText(text);
-    const prev = btn.textContent;
-    btn.textContent = lang === 'hi' ? 'कॉपी हो गया' : 'Copied';
-    showToast(lang === 'hi' ? 'क्लिपबोर्ड पर कॉपी' : 'Copied — paste in Terminal');
-    setTimeout(() => { btn.textContent = prev; }, 1400);
-  } catch {
-    btn.textContent = 'Select & copy';
-  }
-}
-
-document.querySelectorAll('.tab').forEach((tab) => {
-  tab.addEventListener('click', () => setOs(tab.dataset.os));
-  tab.addEventListener('keydown', (e) => {
-    const tabs = [...document.querySelectorAll('.tab')];
-    const i = tabs.indexOf(tab);
-    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-      e.preventDefault();
-      const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
-      next.focus();
-      setOs(next.dataset.os);
-    }
-  });
-});
-
-document.getElementById('copy-btn')?.addEventListener('click', (e) => {
-  copyText(document.getElementById('install-cmd').textContent, e.currentTarget);
-});
-document.getElementById('copy-btn-2')?.addEventListener('click', (e) => {
-  copyText(document.getElementById('install-cmd-2').textContent, e.currentTarget);
-});
-document.getElementById('hero-copy')?.addEventListener('click', (e) => {
-  copyText(window.__trackoCmd || cmds[detectOs()], e.currentTarget);
-});
 
 document.querySelectorAll('[data-lang]').forEach((btn) => {
   btn.addEventListener('click', () => applyLang(btn.dataset.lang));
 });
 
-setOs(detectOs());
 applyLang(lang);
 
 function currentTheme() {
@@ -172,8 +78,6 @@ fetch('./downloads/manifest.json')
     if (verEl) verEl.textContent = `API / plan ${api} · world_class`;
     const deskEl = document.getElementById('spec-desktop-version');
     if (deskEl) deskEl.textContent = `Desktop build ${desk}`;
-
-    setOs(document.querySelector('.tab.active')?.dataset.os || detectOs());
   })
   .catch(() => {});
 
