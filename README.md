@@ -1,79 +1,49 @@
-<p align="center">
-  <img src="./assets/logo-mark-512.png" alt="Tracko" width="128" />
-</p>
+<div align="center">
 
-<h1 align="center">Tracko</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/social/tracko-banner-dark.png">
+  <img src="docs/social/tracko-banner-light.png" width="840" alt="Tracko: freight, finally clear. Logistics TMS for India.">
+</picture>
 
-<p align="center">
-  <strong>Freight, finally clear.</strong><br />
-  Logistics TMS for India · Desktop builds on request · web on any OS · phones · 30-day trial · Private source
-</p>
+[![License: Zyvor Production Licence v2.0](https://img.shields.io/badge/license-Zyvor_Production_Licence_v2.0-0071e3)](LICENSE)
 
-<p align="center">
-  <a href="https://zyvorai.github.io/tracko-install/"><img alt="Public beta" src="https://img.shields.io/badge/public%20beta-0.3.0-0071e3?style=flat-square" /></a>
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-Apple%20Silicon-black?style=flat-square" />
-  <img alt="Source" src="https://img.shields.io/badge/source-private-6e6e73?style=flat-square" />
-</p>
+[Quickstart](#quickstart) &nbsp;·&nbsp; [Documentation](#documentation) &nbsp;·&nbsp; [Client overview (PDF)](docs/Tracko-Client-Overview.pdf)
 
-<p align="center">
-  <a href="https://zyvorai.github.io/tracko-install/"><strong>Install site</strong></a>
-  ·
-  <a href="./PUBLIC_TEST.md">Test guide</a>
-  ·
-  <a href="./CHANGELOG.md">Changelog</a>
-  ·
-  <a href="./PRIVACY.md">Privacy</a>
-  ·
-  <a href="./SECURITY.md">Security</a>
-</p>
+</div>
 
----
+<img alt="Tracko Control Tower: a fleet map with live trips and open exceptions. Demo data." src="assets/map-control-tower.png" width="840">
 
-[Client overview (PDF)](docs/Tracko-Client-Overview.pdf)
+*Control Tower on a demo hub. The trips and figures are demo data.*
 
-## Install
+Tracko is a logistics TMS for India: a hub you run, with desktop, web and phone apps. The source code is private; this repository holds the public guides, brand assets and phone app downloads.
 
-There is no public desktop download yet (this repository has no releases). Email <sales@zyvor.dev> for the Mac or Windows build and a free 30-day trial key. Driver and Scanner IPA/APK files are in [`downloads/`](./downloads).
+## Quickstart
 
-Then: **Server / Settings** → your hub (`http://127.0.0.1:8080` or LAN).
+1. **Desktop (Mac or Windows):** there is no public download. Email <sales@zyvor.dev> for the build and a free 30-day trial key.
+2. **Phones:** Driver and Scanner files are in [`downloads/`](downloads). The Android APKs are debug builds. The iPhone IPAs are development builds that install only on registered devices.
+3. **Connect:** open **Server / Settings** and enter your hub's address (for example `http://127.0.0.1:8080` or a LAN address).
 
----
+The [public test guide](PUBLIC_TEST.md) walks through a first pass.
 
-## On the public site
+## What you get
 
-| Section | What |
-|---------|------|
-| [Downloads](./#downloads) | Driver/Scanner IPA + APK · desktop builds on request |
-| Install | How to request the desktop build |
-| Gallery / features | Control tower, India pack |
-| Docs | [VENDOR_UAT](./VENDOR_UAT.md) · [MOBILE_RELEASE](./MOBILE_RELEASE.md) · [INTEGRATIONS](./INTEGRATIONS.md) · [WHATSAPP](./WHATSAPP.md) |
-| Privacy / security | Hub-owned data model |
-| Brand kit | SVG + PNG logos, OG |
+| Area | Notes |
+|---|---|
+| **Control Tower** | Live fleet map on the hub. A demo hub animates simulated GPS; a production hub shows only real pings. |
+| **Shipments and billing** | Compliance drawer, LR/CN printing, assignment, settlements and e-Way fields. |
+| **Phone apps** | Driver and Scanner, paired to your hub. |
+| **Customer portal** | Sign-in, tracking and carrier pages in English, Hindi and Gujarati. |
+| **India connectors** | NIC e-Way, ULIP, WhatsApp and FASTag return demo responses until you put their credentials on the hub. [Integrations](INTEGRATIONS.md) |
+| **Your data** | Shipment, GPS and operations data stay on your hub. [Privacy](PRIVACY.md) |
 
----
+## Documentation
 
-## Public beta status
-
-| Surface | Status |
-|---------|--------|
-| Desktop download (Mac, Windows) | Not public; email sales@zyvor.dev |
-| Phone IPA/APK sideload | Live (UDID); TestFlight export ready |
-| Realtime map (hub) | Live |
-| India live rails | Env-gated — demo until credentials |
-| Postgres SoT | `DATABASE_URL` → `postgres+json-cache` |
-| Source | Private |
-
----
-
-## Brand
-
-| Asset | Path |
-|-------|------|
-| Mark SVG | [`assets/logo-mark.svg`](./assets/logo-mark.svg) |
-| PNG 512 | [`assets/logo-mark-512.png`](./assets/logo-mark-512.png) |
-| PNG 1024 | [`assets/logo-mark-1024.png`](./assets/logo-mark-1024.png) |
-
-**No application source** is published in this repository.
+| Topic | Pages |
+|---|---|
+| Testing and rollout | [Public test](PUBLIC_TEST.md) · [Vendor UAT](VENDOR_UAT.md) · [Pilot](PILOT.md) |
+| Apps and integrations | [Mobile release](MOBILE_RELEASE.md) · [Integrations](INTEGRATIONS.md) · [WhatsApp](WHATSAPP.md) |
+| Privacy and security | [Privacy](PRIVACY.md) · [Security](SECURITY.md) |
+| Changes and brand | [Changelog](CHANGELOG.md) · [Logo (SVG)](assets/logo-mark.svg) · [Logo (PNG)](assets/logo-mark-1024.png) |
 
 ## License
 
