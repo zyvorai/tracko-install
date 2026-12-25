@@ -8,6 +8,8 @@
 
 </div>
 
+<p align="center"><b>Your trips, shipments and settlements on a hub you run.</b></p>
+
 <img alt="Tracko Control Tower: a fleet map with live trips and open exceptions. Demo data." src="assets/map-control-tower.png" width="840">
 
 *Control Tower on a demo hub. The trips and figures are demo data.*
@@ -24,14 +26,64 @@ The [public test guide](PUBLIC_TEST.md) walks through a first pass.
 
 ## What you get
 
-| Area | Notes |
-|---|---|
-| **Control Tower** | Live fleet map on the hub. A demo hub animates simulated GPS; a production hub shows only real pings. |
-| **Shipments and billing** | Compliance drawer, LR/CN printing, assignment, settlements and e-Way fields. |
-| **Phone apps** | Driver and Scanner, paired to your hub. |
-| **Customer portal** | Sign-in, tracking and carrier pages in English, Hindi and Gujarati. |
-| **India connectors** | NIC e-Way, ULIP, WhatsApp and FASTag return demo responses until you put their credentials on the hub. [Integrations](INTEGRATIONS.md) |
-| **Your data** | Shipment, GPS and operations data stay on your hub. [Privacy](PRIVACY.md) |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Control Tower**
+
+Live fleet map on the hub. A demo hub animates simulated GPS; a production hub shows only real pings.
+
+</td>
+<td width="33%" valign="top">
+
+**Shipments and billing**
+
+Compliance drawer, LR/CN printing, assignment, settlements and e-Way fields.
+
+</td>
+<td width="33%" valign="top">
+
+**Phone apps**
+
+Driver and Scanner, paired to your hub.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Customer portal**
+
+Sign-in, tracking and carrier pages in English, Hindi and Gujarati.
+
+</td>
+<td width="33%" valign="top">
+
+**India connectors**
+
+NIC e-Way, ULIP, WhatsApp and FASTag return demo responses until you put their credentials on the hub. [Integrations](INTEGRATIONS.md)
+
+</td>
+<td width="33%" valign="top">
+
+**Your data**
+
+Shipment, GPS and operations data stay on your hub. [Privacy](PRIVACY.md)
+
+</td>
+</tr>
+</table>
+
+## How it fits together
+
+```mermaid
+flowchart LR
+  D["Desktop app<br/>Mac or Windows"] --> H[("Your Tracko hub")]
+  P["Driver and Scanner<br/>phone apps"] --> H
+  C["Web customer portal"] --> H
+  H -. "needs your credentials" .-> I["e-Way, ULIP, WhatsApp, FASTag"]
+```
 
 ## Documentation
 
