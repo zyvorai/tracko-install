@@ -1,6 +1,6 @@
 # Tracko — Vendor UAT (end-to-end onboarding)
 
-Public beta install site: https://zyvorai.github.io/tracko-install/
+Public beta downloads and guides: https://github.com/zyvorai/tracko-install (there is no hosted website)
 
 One hub serves the API **and** phone/web PWAs. Keep `DEMO_MODE=true` so portal OTP shows on-screen codes.
 
@@ -30,17 +30,14 @@ Note the machine’s **LAN IP**. Testers use `http://<LAN>:8088` (or `:8080` if 
 
 ## Tester (Mac desktop)
 
-1. Install (Apple Silicon):
-   ```bash
-   curl -fsSL https://zyvorai.github.io/tracko-install/install.sh | bash
-   ```
-   Intel Mac: build from source or use hub PWAs in browser — `install.sh` is arm64-first.
+1. Install (Apple Silicon): There is no public desktop download: email <sales@zyvor.dev> for the build.
+   Intel Mac: use the hub PWAs in a browser.
 2. First launch → **Connect to your hub** → paste `http://<LAN>:8088` → **Save & test**.
 3. **Control Tower** — live map + **Carrier tenders** strip (after web accept).
 4. Browser → `/app/` → **Save hub** on landing if needed → **Carrier install** → copy install code.
 5. Phone apps (same Wi‑Fi as hub):
    - Driver `/driver/` · Scanner `/scanner/?pair=SCAN-DEMO` (set hub → **Pair to hub**; use **PKG chips** if camera blocked on LAN HTTP)
-   - Native IPA/APK from homepage Downloads (UDID registered). See [MOBILE_RELEASE.md](./MOBILE_RELEASE.md).
+   - Native IPA/APK from [`downloads/`](downloads) (UDID registered). See [MOBILE_RELEASE.md](./MOBILE_RELEASE.md).
 6. Driver → hub URL → link `TRACKO-DEMO` → **At door** checklist.
 7. Scanner → pair → prefer PKG chips → same `scan_id` retry is idempotent.
 8. Portal OTP login → on-screen **demo OTP** (not the driver code).

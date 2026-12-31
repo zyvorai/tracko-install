@@ -10,7 +10,7 @@ Docs were refreshed against the hub on 2026-11-05 (hardening, production mode, r
 - Muse-style Mac one-liner: `install.sh`
 - Docs: `VENDOR_UAT.md`, `MOBILE_RELEASE.md`, `INTEGRATIONS.md`, `WHATSAPP.md`, `PILOT.md`, `WORLD_CLASS.md` are **copies of `docs/` in the tracko repo** — edit them there, then run `./scripts/sync-guides.sh` (copies them and turns links to unpublished docs into plain text) so the two never drift.
 
-Live: https://zyvorai.github.io/tracko-install/
+GitHub Pages is off for this repository, so https://zyvorai.github.io/tracko-install/ returns 404. Do not publish that URL as an install path.
 
 ## Deploy Pages (prefer local)
 

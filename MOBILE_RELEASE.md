@@ -69,7 +69,7 @@ Sideload via `adb install -r site/downloads/Tracko-Driver.apk` (USB debugging) o
 
 ## Distribution policy
 
-Copy IPAs/APKs into `site/downloads/` (and `tracko-install/downloads/`). Update `manifest.json` phone fields. Homepage **Downloads** on https://zyvorai.github.io/tracko-install/#downloads links these files for vendor UAT.
+Copy IPAs/APKs into `site/downloads/` (and `tracko-install/downloads/`). Update `manifest.json` phone fields. Vendors download these files from https://github.com/zyvorai/tracko-install/tree/main/downloads.
 
 ## Native capabilities (Driver / Scanner)
 - **Driver background GPS:** `@capacitor-community/background-geolocation` (Android foreground service, iOS `UIBackgroundModes: location`). The plugin's Android Gradle file predates AGP 9, so `apps/driver/patches/*.patch` (applied by `patch-package` on `npm install`) fixes it; re-check the patch when bumping the plugin. Users must allow location "Always"; the app opens Settings if it is denied. Browsers/PWAs keep the foreground-only fallback.

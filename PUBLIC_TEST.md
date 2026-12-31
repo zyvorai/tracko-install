@@ -2,14 +2,14 @@
 
 Welcome. This is a **public beta** of the Tracko desktop + phone install. Source stays private.
 
-**Site:** https://zyvorai.github.io/tracko-install/  
+**Downloads and guides:** https://github.com/zyvorai/tracko-install (there is no hosted website)  
 **Vendor UAT:** [VENDOR_UAT.md](./VENDOR_UAT.md) · **Mobile:** [MOBILE_RELEASE.md](./MOBILE_RELEASE.md) · **Integrations:** [INTEGRATIONS.md](./INTEGRATIONS.md)  
 **Changelog:** [CHANGELOG.md](./CHANGELOG.md) · **Privacy:** [PRIVACY.md](./PRIVACY.md)
 
 ## 15-minute pass
 
 1. **Install (Mac)**  
-   There is no public desktop download yet: email <sales@zyvor.dev> for the build. Phone IPA/APK files are in homepage [Downloads](./#downloads).
+   There is no public desktop download yet: email <sales@zyvor.dev> for the build. Phone IPA/APK files are in [`downloads/`](downloads).
 2. **Open Tracko** from `/Applications`.
 3. **Connect to your hub** → `http://<hub-lan-ip>:8088` (or `:8080` if Tracko owns it) → **Save & test**.
 4. **Control Tower** — fleet map. A demo hub (`DEMO_MODE=true`) animates a GPS simulator; a production hub shows only real pings. On a hub with `REQUIRE_RBAC=1`, sign in on the desktop first (live positions are sent to signed-in staff only).
