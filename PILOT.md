@@ -44,15 +44,15 @@ Point desktop **Server / Settings** at `http://127.0.0.1:8080` (or LAN IP of thi
 
 ## Intel Mac testers
 
-- **Apple Silicon** Mac: `curl -fsSL https://zyvorai.github.io/tracko-install/install.sh | bash` (arm64 DMG).
-- **Intel Mac:** install.sh / DMG is arm64-first. Use hub PWAs in Chrome:
+- **Apple Silicon** Mac: There is no public desktop download: email <sales@zyvor.dev> for the build.
+- **Intel Mac:** the DMG is arm64-first. Use hub PWAs in Chrome:
   - `http://<hub>:8088/app/` · `/driver/` · `/scanner/?pair=SCAN-DEMO`
-  - Or build desktop from source: `cd apps/desktop && npm i && npm run tauri build` (native arch).
+  - With access to the private source: `cd apps/desktop && npm i && npm run tauri build` (native arch).
 
 ## Pilot caveats
 
 - India rails (NIC/ULIP/WhatsApp/FASTag/payouts) = **demo** until env credentials (INTEGRATIONS.md); `/health` → `integrations` shows live|demo
 - With `DATABASE_URL` the full snapshot lives in Postgres and the JSON file is a cache. At boot the fresher of the two wins (`conflict.version`): `/health` shows `postgres+json-cache` when Postgres was adopted and `memory+json+postgres` when a newer JSON file was kept (or Postgres was empty). Optional: `TRACKO_STORE_MODE=postgres` (always Postgres), `TRACKO_PG_SYNC_SECS=20` (min 5). See MIGRATIONS.md
 - Prefer hub on `:8088` if `:8080` is taken (e.g. Setura); smoke: `./scripts/smoke-onboard.sh http://127.0.0.1:8088`
-- Public install: https://zyvorai.github.io/tracko-install/ · phones: MOBILE_RELEASE.md
+- Public downloads and guides: https://github.com/zyvorai/tracko-install · phones: MOBILE_RELEASE.md
 - Full remaining-gap report (implemented demo wiring): Tracko UAT remaining gaps.md
